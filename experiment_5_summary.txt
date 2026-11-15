@@ -1,0 +1,26 @@
+
+EXPERIMENT 5: STATISTICAL VALIDATION
+
+Individuals analysed: 89
+
+Shell shape permutation test:
+Pseudo-F: 189.7967
+Permutation p-value: 0.00010
+
+Allometry correlations:
+Principal Component  Spearman Correlation      P-value
+                PC1             -0.710044 6.640791e-15
+                PC2             -0.145523 1.736066e-01
+
+Population groups: 5
+Sex categories: 2
+
+Interpretation:
+The permutation analysis evaluates whether shell groups
+differ in their multivariate Procrustes shape coordinates.
+
+The allometry analysis investigates associations between
+centroid size and principal component scores.
+
+These analyses are observational and do not establish
+environmental or evolutionary causation.

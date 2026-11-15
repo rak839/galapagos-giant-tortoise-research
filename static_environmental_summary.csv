@@ -1,0 +1,13 @@
+Dataset,Variable,Units,Dimensions,Missing_values,Minimum,Maximum
+GAR_d02km_static_hgt,lon,degrees_east,"{'south_north': 230, 'west_east': 245}",0,-92.50609588623047,-88.1140365600586
+GAR_d02km_static_hgt,lat,degrees_north,"{'south_north': 230, 'west_east': 245}",0,-2.4652817249298096,1.6557773351669312
+GAR_d02km_static_hgt,hgt,m,"{'time': 1, 'south_north': 230, 'west_east': 245}",0,0.0,1509.937744140625
+GAR_d02km_static_lai,lon,degrees_east,"{'south_north': 230, 'west_east': 245}",0,-92.50609588623047,-88.1140365600586
+GAR_d02km_static_lai,lat,degrees_north,"{'south_north': 230, 'west_east': 245}",0,-2.4652817249298096,1.6557773351669312
+GAR_d02km_static_lai,lai,m-2/m-2,"{'time': 1, 'south_north': 230, 'west_east': 245}",0,0.0,6.480000019073486
+GAR_d02km_static_landmask,lon,degrees_east,"{'south_north': 230, 'west_east': 245}",0,-92.50609588623047,-88.1140365600586
+GAR_d02km_static_landmask,lat,degrees_north,"{'south_north': 230, 'west_east': 245}",0,-2.4652817249298096,1.6557773351669312
+GAR_d02km_static_landmask,landmask,-,"{'time': 1, 'south_north': 230, 'west_east': 245}",0,0.0,1.0
+GAR_d02km_static_vegfra,lon,degrees_east,"{'south_north': 230, 'west_east': 245}",0,-92.50609588623047,-88.1140365600586
+GAR_d02km_static_vegfra,lat,degrees_north,"{'south_north': 230, 'west_east': 245}",0,-2.4652817249298096,1.6557773351669312
+GAR_d02km_static_vegfra,vegfra,-,"{'time': 1, 'south_north': 230, 'west_east': 245}",0,0.0,89.93225860595703

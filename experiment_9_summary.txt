@@ -1,0 +1,28 @@
+
+EXPERIMENT 9: ADVANCED MORPHOMETRIC INTERPRETATION
+
+Objective:
+Investigate differences in mean shell shape, population-level shape
+variation, and the relationship between body size and shell shape.
+
+Analyses:
+1. Population mean Procrustes-aligned configurations.
+2. Pairwise distances between population mean shapes.
+3. Three-dimensional visualisation of mean landmark configurations.
+4. Spearman correlations between log centroid size and PCA scores.
+5. Individual distances from population mean configurations.
+6. Within-population shape variability.
+
+Important limitations:
+- Five population units are represented.
+- Shell category is completely confounded with population.
+- Pairwise distances are descriptive and are not significance tests.
+- Landmark configurations are not reconstructed shell surfaces.
+- PCA correlations are exploratory, not a complete multivariate allometry model.
+- Results depend on the landmark ordering and Procrustes alignment.
+- Population differences cannot be interpreted as causal environmental effects.
+
+Interpretation:
+The analyses describe the extent of shape variation within and between
+the sampled populations. They do not independently establish that shell
+category or environmental conditions caused the observed differences.

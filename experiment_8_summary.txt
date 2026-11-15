@@ -1,0 +1,29 @@
+
+EXPERIMENT 8: ADVANCED MACHINE LEARNING VALIDATION
+
+Objective:
+Evaluate the reliability and generalisation limitations of machine-learning
+models trained to predict giant tortoise shell category from Procrustes
+shape coordinates.
+
+Methods:
+1. Stratified five-fold cross-validation.
+2. Logistic Regression with scaling and PCA.
+3. Support Vector Machine with scaling and PCA.
+4. Random Forest classification.
+5. Population-grouped validation diagnostic.
+6. Random Forest feature importance.
+
+Important limitations:
+- The dataset contains only 89 individuals.
+- There are 75 shape-coordinate features.
+- Shell category is completely confounded with population.
+- There are only five population groups.
+- Random cross-validation may overestimate generalisation.
+- Grouped validation is constrained by the population-shell confounding.
+- Feature importance does not establish causation or biological mechanisms.
+
+Interpretation:
+Model performance must be considered alongside the sampling design.
+Random cross-validation measures prediction among individuals from the
+represented populations, not necessarily prediction for new populations.

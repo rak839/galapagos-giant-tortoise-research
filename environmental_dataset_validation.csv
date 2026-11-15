@@ -1,0 +1,3 @@
+Dataset,Variable,Units,Dimensions,Missing_values,Total_values,Start_date,End_date
+precipitation,prcp,mm h-1,"{'time': 15, 'south_north': 230, 'west_east': 245}",0,845250,1991-01-01T00:00:00.000000000,2020-01-01T00:00:00.000000000
+temperature,t2,k,"{'time': 6, 'south_north': 230, 'west_east': 245}",0,338100,2011-01-01T00:00:00.000000000,2020-01-01T00:00:00.000000000

@@ -1,7 +1,14 @@
 
-# Python
+# Raw datasets
+data/raw/
+*.xls
+*.xlsx
+*.nc
+*.netcdf
+
+# Python temporary files
 __pycache__/
-*.py[cod]
+*.pyc
 .ipynb_checkpoints/
 
 # Virtual environments
@@ -9,17 +16,5 @@ venv/
 .venv/
 env/
 
-# IDE
+# Editor settings
 .vscode/
-
-# Raw research datasets
-data/raw/
-*.xls
-*.xlsx
-*.nc
-*.netcdf
-
-# Temporary files
-.DS_Store
-Thumbs.db
-*.tmp

@@ -1,0 +1,10 @@
+EXPERIMENT 7: ENVIRONMENTAL DATA PROCESSING
+Precipitation files: 15
+Temperature files: 6
+Static files: 4
+
+Precipitation dimensions:
+Frozen({'time': 15, 'south_north': 230, 'west_east': 245})
+
+Temperature dimensions:
+Frozen({'time': 6, 'south_north': 230, 'west_east': 245})

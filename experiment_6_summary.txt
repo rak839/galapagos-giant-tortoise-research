@@ -1,0 +1,29 @@
+
+EXPERIMENT 6: MACHINE LEARNING CLASSIFICATION
+
+Objective:
+Evaluate whether Procrustes shell morphology coordinates can
+distinguish the shell categories in the tortoise dataset.
+
+Number of observations: 89
+Number of shape features: 75
+Number of shell categories: 2
+Cross-validation folds: 5
+
+Model comparison:
+              Model  Accuracy  Balanced Accuracy  Precision  Recall  F1 Score
+Logistic Regression       1.0                1.0        1.0     1.0       1.0
+                SVM       1.0                1.0        1.0     1.0       1.0
+      Random Forest       1.0                1.0        1.0     1.0       1.0
+
+Best model by cross-validated balanced accuracy:
+Logistic Regression
+
+Important limitations:
+- The dataset contains a relatively small number of individuals.
+- Population structure may influence classification.
+- Random stratified cross-validation does not establish
+  generalisation to entirely new populations.
+- Training-data confusion matrix is descriptive, not an
+  independent test evaluation.
+- Classification does not establish environmental causation.

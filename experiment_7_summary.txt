@@ -1,0 +1,32 @@
+
+EXPERIMENT 7: ENVIRONMENTAL ANALYSIS
+
+Research objective:
+To examine the environmental context of the Galapagos giant tortoise
+populations represented in the morphometric dataset.
+
+Environmental sources:
+1. GAR gridded climate datasets.
+2. Charles Darwin Foundation climate station CSV records.
+
+Population units:
+1. Santa Cruz_Cerro Fatal
+2. Santa Cruz_La Reserva
+3. Isabela_Cerro Azul
+4. Pinzon_ephippium
+5. Espanola_hoodensis
+
+Important limitations:
+- Population-level environmental analysis has only five population units.
+- Shell category is completely confounded with population in this dataset.
+- The two Santa Cruz populations are distinct sampling areas on the same island.
+- Exact population sampling coordinates have not yet been verified.
+- Climate station records represent their station locations, not all tortoise
+  sampling locations.
+- Environmental associations must not be interpreted as causal effects.
+- Individual tortoises are not independent environmental sampling units.
+
+Interpretation:
+Environmental patterns can be described using the available climate records.
+Population-level environmental extraction and comparisons require verified
+sampling coordinates or suitable population habitat boundaries.
